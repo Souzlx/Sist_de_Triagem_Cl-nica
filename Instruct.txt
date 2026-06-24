@@ -1,0 +1,3 @@
+Terminal 1: Digite: python api.py
+
+Terminal 2: Digite: streamlit run app_web.py
